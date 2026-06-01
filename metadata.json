@@ -1,0 +1,6 @@
+{
+  "name": "FindGlass",
+  "description": "MVP do aplicativo FindGlass para configuração e rastreamento de micro-tags acessíveis para idosos e pessoas com TDAH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
