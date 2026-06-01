@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# FindGlass - MVP Acessibilidade
 
-# Run and deploy your AI Studio app
+## Integrantes do Grupo
+- Gabriel Gaioti Pinto
+- Leonardo Antonio da Silva
+- Otavio Augusto de Assis Zinidarcis
+- Yasmin
+- 7º Período - Ciência da Computação
 
-This contains everything you need to run your app locally.
+## O Projeto
+O FindGlass é um ecossistema de rastreamento focado em acessibilidade para idosos e pessoas com TDAH. Este MVP foca no aplicativo mobile (simulado via Web View) que serve como central de comando para as micro-tags. O hardware (BLE) e o mapa foram mockados para validar a interface e a experiência do usuário.
 
-View your app in AI Studio: https://ai.studio/apps/f8fb7d06-0c7a-4843-aadf-8a48fff0d79f
+## Como a IA foi utilizada (Spec Driven Design)
+Seguindo as diretrizes da disciplina, não solicitamos a geração de código direto para a IA. O fluxo foi:
+1. Utilizamos a Inteligência Artificial para gerar um documento de regras de negócio, UI/UX e arquitetura (localizado em `docs/SPECIFICATION.md`).
+2. Após validar se os critérios de acessibilidade (alto contraste, botões grandes) estavam corretos, fornecemos o `.md` como contexto base.
+3. A IA gerou o código React + Tailwind lendo estritamente o que estava especificado, evitando alucinações e garantindo um escopo fechado.
 
-## Run Locally
+## Principais Aprendizados
+- **Controle de Escopo:** O Spec Driven Design impede que a IA adicione bibliotecas desnecessárias.
+- **Produtividade:** Mockar dependências de hardware permitiu ter um MVP testável visualmente em minutos.
+- **Acessibilidade:** Desenvolver pensando em alto contraste e fontes grandes exige componentes customizados desde o início, o que foi facilitado pelo uso do Tailwind CSS mapeado na especificação.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Como rodar o projeto localmente (Avaliação)
+1. Instale as dependências: `npm install`
+2. Rode o servidor de desenvolvimento: `npm run dev`
+3. Abra a URL local no navegador.
